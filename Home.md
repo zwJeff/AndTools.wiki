@@ -27,10 +27,9 @@
 
  2）初始化：
 
- play = (BannerCirlePlayer) findViewById(R.id.banner_circle_piayer);
+        play = (BannerCirlePlayer) findViewById(R.id.banner_circle_piayer);
         final List<String> urlList = new ArrayList<>();
         urlList.add("url.jpg");
-        ....
         urlList.add("url.jpg");
         List<View.OnClickListener> lis = new ArrayList<>();
         lis.add(new View.OnClickListener() {
@@ -39,13 +38,11 @@
               //点击事件
             }
         });
-      
         lis.add(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
              //点击事件
             }
         });
-
         play.setmImageLoader(new MyImageLoader(MainActivity.this));
         play.setData(urlList,lis,true);
