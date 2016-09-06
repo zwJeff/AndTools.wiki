@@ -18,12 +18,11 @@
 
  1）布局文件：
 
-<com.jeff.mybannercircledemo.BannerCirlePlayer
+    <com.jeff.mybannercircledemo.BannerCirlePlayer
        android:id="@+id/banner_circle_piayer"
        android:layout_width="match_parent"
        android:layout_height="150dp">
-
-   </com.jeff.mybannercircledemo.BannerCirlePlayer>
+    </com.jeff.mybannercircledemo.BannerCirlePlayer>
 
  2）初始化：
 
