@@ -15,6 +15,7 @@
 **用例：**
 
  1）布局文件：
+
 `  <com.jeff.mybannercircledemo.BannerCirlePlayer`
        `android:id="@+id/banner_circle_piayer"`
        `android:layout_width="match_parent"`
@@ -23,11 +24,12 @@
    `</com.jeff.mybannercircledemo.BannerCirlePlayer>`
 
  2）初始化：
+
 ` play = (BannerCirlePlayer) findViewById(R.id.banner_circle_piayer);`
         `final List<String> urlList = new ArrayList<>();`
-        `urlList.add("http://img.mukewang.com/5704ae850001f59906000338-240-135.jpg");`
+        `urlList.add("url.jpg");`
         `....`
-        `urlList.add("http://img.mukewang.com/540e57300001d6d906000338-240-135.jpg");`
+        `urlList.add("url.jpg");`
         `List<View.OnClickListener> lis = new ArrayList<>();`
         `lis.add(new View.OnClickListener() {`
             `@Override`
