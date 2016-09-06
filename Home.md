@@ -47,5 +47,5 @@
             `}`
         `});`
 
-        `play.setmImageLoader(new MyImageLoader(MainActivity.this));`
+       ` play.setmImageLoader(new MyImageLoader(MainActivity.this));`
         `play.setData(urlList,lis,true);`
