@@ -6,20 +6,35 @@
 
 ##   框架包含组件及工具类（持续增加中...）
 ### 组件
-* 图片轮播组件 BannerCircleView
-* 通用标题栏组件 TitleView
-* 类似头条 可滚动的标题选择栏 TabStrip
-* 不可滚动的GridView NoScrollGridView
-* 横向滚动的ListView HorizontalListView
+* [图片轮播组件 BannerCircleView](https://github.com/zwJeff/AndTools/wiki/%E5%9B%BE%E7%89%87%E8%BD%AE%E6%92%AD%E7%BB%84%E4%BB%B6%E8%AF%B4%E6%98%8E)
+* [通用标题栏组件 TitleView](https://github.com/zwJeff/AndTools/wiki/%E9%80%9A%E7%94%A8%E6%A0%87%E9%A2%98%E6%A0%8F%E7%BB%84%E4%BB%B6-TitleView)
+* [类似头条 可滚动的标题选择栏 TabStrip]()
+* [不可滚动的GridView NoScrollGridView]()
+* [横向滚动的ListView HorizontalListView]()
 ### 工具类
-* 位图工具类 BitmapUtils
-* 网络检测工具类 NetCheckUtils
-* 字符串工具类 StringUtils
-* UI工具类 UIUtils
+* [位图工具类 BitmapUtils]()
+* [网络检测工具类 NetCheckUtils]()
+* [字符串工具类 StringUtils]()
+* [UI工具类 UIUtils]()
 
-##          优点：
-* 最后一张图片到第一张图片过渡自然
-* 每一张图片都会显示指定延迟时间，不会因为人为滑动导致的跳页和时间错乱
-* 通过ImageViewLoader加载图片可实现图片缓存，不会出现过多图片造成oor
-* 通过传入url的数量动态决定轮播图的数量
- 
+
+###   Android Studio Gradle 快速引用
+####  1.配置JitPack仓库
+``` gradle
+allprojects {
+            repositories {
+                jcenter()                     //安卓默认的jcenter库
+                maven { url 'https://jitpack.io' } //为使用AndTools新增的库
+            }
+        }
+```
+####  2.在 dependencies 中 引入AndTools库 
+``` gradle
+dependencies {
+	compile 'com.github.zwJeff:AndTools:1.0.11'
+}
+```
+
+###   各个组件工具类 的快速使用
+
+#### 使用方法 参见各个组件和工具类说明
